@@ -1,0 +1,16 @@
+lấy tk mk bên trang quản lý admin
+là email và mk của bác sĩ (mk thường là 123456)
+
+http://localhost:3001/login-doctor
+
+---------
+link trang chủ:
+
+http://localhost:3000/
+
+---------
+link vào trang quản lý admin
+email: admin1@gmail.com
+mk: 123456
+
+http://localhost:3000/admin/login-admin
